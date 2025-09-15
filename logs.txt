@@ -1,0 +1,76 @@
+[ +720 ms] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[   +1 ms] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[   +6 ms] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[   +2 ms] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[   +1 ms] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[ +124 ms] executing: C:\Users\saudat imam kabir\AppData\Local\Android\sdk\platform-tools\adb.exe devices -l
+[ +215 ms] List of devices attached
+[  +15 ms] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[  +62 ms] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[ +206 ms] Connected devices:
+[ +140 ms] Windows (desktop) • windows • windows-x64    • Microsoft Windows [Version 10.0.19045.4894]
+[   +1 ms] Chrome (web)      • chrome  • web-javascript • Google Chrome 136.0.7103.93
+[        ] Edge (web)        • edge    • web-javascript • Microsoft Edge 84.0.522.52
+[   +1 ms] [1]: Windows (windows)
+[        ] [2]: Chrome (chrome)
+[        ] [3]: Edge (edge)
+[   +3 ms] Please choose one (or "q" to quit)
+[        ] : 
+[+61967 ms] u
+[        ] Please choose one (or "q" to quit)
+[        ] : 
+[ +303 ms] j
+[   +1 ms] Please choose one (or "q" to quit)
+[        ] : 
+[+82102 ms] i
+[        ] Please choose one (or "q" to quit)
+[        ] : 
+[ +193 ms] j
+[        ] Please choose one (or "q" to quit)
+[        ] : 
+[ +654 ms] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[   +1 ms] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[   +7 ms] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[ +144 ms] executing: C:\Users\saudat imam kabir\AppData\Local\Android\sdk\platform-tools\adb.exe devices -l
+[ +210 ms] List of devices attached
+[  +14 ms] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[  +16 ms] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[ +192 ms] Connected devices:
+[ +238 ms] Windows (desktop) • windows • windows-x64    • Microsoft Windows [Version 10.0.19045.4894]
+[        ] Chrome (web)      • chrome  • web-javascript • Google Chrome 136.0.7103.93
+[        ] Edge (web)        • edge    • web-javascript • Microsoft Edge 84.0.522.52
+[   +1 ms] [1]: Windows (windows)
+[        ] [2]: Chrome (chrome)
+[        ] [3]: Edge (edge)
+[   +3 ms] Please choose one (or "q" to quit)
+[        ] : 

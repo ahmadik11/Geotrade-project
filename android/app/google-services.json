@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "470152984014",
+    "project_id": "geotrade-4643e",
+    "storage_bucket": "geotrade-4643e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:470152984014:android:79c93624516cf525e9679f",
+        "android_client_info": {
+          "package_name": "com.example.projects"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA6GDZFJg_GK8JnqJR1MD-utRm7Qs5nu50"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
